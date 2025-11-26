@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object</title>
+</head>
+<body>
+    <script>
+        // null yaitu tidak memiliki nilai atau nilai kosong
+        // object yaitu yang memiliki properti (objek variabel) dan metode (objek fungsi)
+        var a;
+        a = null;
+        var b = null;
+
+        document.writeln(a);
+        document.write("<br>");
+        document.write(b);
+        document.write("<br>");
+        document.write(typeof a); //typeof untuk memeriksa tipe data yang digunakan
+
+        document.write("<br>");
+        document.write("<br>");
+
+        var biodata = {                 // properti dari biodata sampai koma pada baris kode namaBelakang
+            namaDepan: "Deniz",
+            namaTengah: "Putra",
+            namaBelakang: "Prasetyo",   // akhir properti
+            showName: function() {      // awal meotde
+                document.write(`Nama: ${this.namaDepan} ${this.namaTengah} ${this.namaBelakang}`)
+            }                           // akhir metode
+        };
+        biodata.showName();
+    </script>
+</body>
+</html>
